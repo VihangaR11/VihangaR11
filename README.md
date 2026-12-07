@@ -108,6 +108,14 @@ Public-sector digital transformation initiative focused on improving complaint a
 
 [View repository](https://github.com/VihangaR11/napvcw-dcfms-prototype)
 
+
+### 🏡 GoodEarth — Real Estate Listing Management System
+
+A responsive Laravel-based real estate platform featuring secure user authentication, property listing management, advanced search and price filtering, multiple-image galleries, wishlists, Google Maps integration, personalized dashboards, and light/dark themes. Built with Laravel, PHP, MySQL, Bootstrap, and JavaScript.
+
+[View repository](https://github.com/VihangaR11/GoodEarth-Real-Estate)
+
+
 ### Extensible ML-Driven Geotechnical Report Generation Platform
 
 Final-year research project that transforms Low Strain Pile Integrity Test data into explainable, ASTM D5882-aligned engineering reports. The platform combines document parsing, waveform extraction, signal-feature engineering, hybrid rule-based and ML classification, REST APIs, and automated PDF/Word report generation.
