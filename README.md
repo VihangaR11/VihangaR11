@@ -106,7 +106,7 @@ Public-sector digital transformation initiative focused on improving complaint a
 
 **Core contributions:** stakeholder analysis · As-Is/To-Be processes · gap analysis · BPMN · use cases · FR/NFR · security requirements · role matrix · data dictionary · solution architecture · prototype design
 
-[View repository](https://github.com/VihangaR11/NAPVCW)
+[View repository](https://github.com/VihangaR11/napvcw-dcfms-prototype)
 
 ### Extensible ML-Driven Geotechnical Report Generation Platform
 
