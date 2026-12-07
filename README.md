@@ -104,22 +104,9 @@ I currently contribute to a **Digital Case Flow Transformation** initiative at S
 
 **Digital Transformation | Business Analysis | Requirements Engineering | System Design | Full-Stack Development**
 
-Spearheaded the analysis, design, and development of the **Digital Case Flow Management System (DCFMS)** for the National Authority for the Protection of Victims of Crime and Witnesses (NAPVCW), Sri Lanka, as part of a public-sector digital transformation initiative.
+Led the analysis, design, and development of a role-based Digital Case Flow Management System for NAPVCW, Sri Lanka, integrating Protection and Legal Registers, case workflows, officer assignments, management approvals, executive dashboards, and reporting to enhance operational efficiency and accountability.
 
-Developed a centralized, role-based platform integrating **Protection and Legal Registers**, complaint registration, case routing, officer assignments, workflow automation, progress monitoring, management approvals, executive dashboards, and institutional reporting.
-
-The solution aims to improve operational efficiency, interdivisional coordination, information accessibility, accountability, and secure case management.
-
-**Key Contributions**
-- **Business Analysis & Process Reengineering:** Stakeholder analysis, As-Is/To-Be workflows, gap analysis, BPMN, and process optimization.
-- **Requirements Engineering:** Use cases, Software Requirements Specification (SRS), functional and non-functional requirements, and acceptance criteria.
-- **System Architecture & Development:** Database design, data dictionary, solution architecture, Laravel-based full-stack development, and PostgreSQL integration.
-- **Workflow Automation:** Case registration, divisional routing, officer assignments, progress reviews, escalations, and management decisions.
-- **Security & Access Control:** Role-based access control (RBAC), authentication, confidentiality requirements, audit trails, and account management.
-- **Data Migration & Reporting:** Historical register integration, data reconciliation, executive analytics, PDF/CSV reporting, and operational dashboards.
-- **Quality Assurance:** Automated regression testing, synthetic end-to-end workflow validation, and security testing.
-
-**Technology Stack:** Laravel · PHP · PostgreSQL · Blade · JavaScript · HTML/CSS · Git · GitHub · PHPUnit
+Core Contributions: Business Analysis · Stakeholder Analysis · As-Is/To-Be Processes · BPMN · Gap Analysis · Requirements Engineering (SRS, FR/NFR) · System Architecture · Database Design · Workflow Automation · RBAC & Security · Data Migration · UI/UX Design · Full-Stack Development · Automated Testing
 
 [View repository](https://github.com/VihangaR11/napvcw-dcfms-prototype)
 
